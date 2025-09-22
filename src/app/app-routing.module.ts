@@ -1,0 +1,15 @@
+import { NgModule } from '@angular/core';
+import { RouterModule, Routes } from '@angular/router';
+import { StudentFormComponent } from './component/student-form/student-form.component';
+import { StudentListComponent } from './component/student-list/student-list.component';
+
+const routes: Routes = [
+  {path: 'add', component: StudentFormComponent},
+  {path: 'view', component: StudentListComponent}
+];
+
+@NgModule({
+  imports: [RouterModule.forRoot(routes)],
+  exports: [RouterModule]
+})
+export class AppRoutingModule { }

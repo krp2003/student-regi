@@ -1,0 +1,70 @@
+<form [formGroup]="fg" (ngSubmit)="onSubmit()">
+    <div>
+        <label>Name: </label>
+        <input type="text" placeholder="Enter name" formControlName="name">
+        <div *ngIf="fg.get('name')?.invalid && (fg.get('name')?.dirty || fg.get('name')?.touched)">
+            <small *ngIf="fg.get('name')?.hasError('required')">
+                Name is required
+            </small>
+        </div>
+    </div>
+    <div>
+        <label>Department: </label>
+        <input type="text" placeholder="Enter department" formControlName="department">
+        <div *ngIf="fg.get('department')?.invalid && (fg.get('department')?.dirty || fg.get('department')?.touched)">
+            <small *ngIf="fg.get('department')?.hasError('required')">
+                Department is required
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Course: </label>
+        <input type="text" placeholder="Enter course" formControlName="course">
+        <div *ngIf="fg.get('course')?.invalid && (fg.get('course')?.dirty || fg.get('course')?.touched)">
+            <small *ngIf="fg.get('course')?.hasError('required')">
+                Course is required
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Email: </label>
+        <input type="text" placeholder="Enter email" formControlName="email">
+        <div *ngIf="fg.get('email')?.invalid && (fg.get('email')?.dirty || fg.get('email')?.touched)">
+            <small *ngIf="fg.get('email')?.hasError('required')">
+                Email is required
+            </small>
+            <small *ngIf="fg.get('email')?.hasError('pattern')">
+                Email must be in required format
+            </small>
+        </div>
+    </div>   
+
+    <div>
+        <label>Phone: </label>
+        <input type="text" placeholder="Enter phone" formControlName="phone">
+        <div *ngIf="fg.get('phone')?.invalid && (fg.get('phone')?.dirty || fg.get('phone')?.touched)">
+            <small *ngIf="fg.get('phone')?.hasError('required')">
+                Phone is required
+            </small>
+            <small *ngIf="fg.get('phone')?.hasError('pattern')">
+                Phone must follow required pattern
+            </small>
+        </div>
+    </div>
+
+    <div>
+        <label>Location: </label>
+        <input type="text" placeholder="Enter location" formControlName="location">
+        <div *ngIf="fg.get('location')?.invalid && (fg.get('location')?.dirty || fg.get('location')?.touched)">
+            <small *ngIf="fg.get('location')?.hasError('required')">
+                Location is required
+            </small>
+        </div>
+    </div>
+
+    <input type="submit" [disabled]="fg.invalid" value="Register">
+</form>
+
+<div><p *ngIf="success" style="color: green;">{{successMessage}}</p></div>

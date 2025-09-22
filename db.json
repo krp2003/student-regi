@@ -1,0 +1,283 @@
+{
+  "students": [
+    {
+      "id": "5a55",
+      "name": "Kunal",
+      "department": "IT",
+      "course": "Engineering",
+      "email": "kunal@email.com",
+      "phone": "8437948598",
+      "location": "Alibag"
+    },
+    {
+      "id": "1db5",
+      "name": "John Doe",
+      "department": "IT",
+      "course": "Engineering",
+      "email": "johndoe@email.com",
+      "phone": "7832948394",
+      "location": "New York"
+    },
+    {
+      "id": "888",
+      "name": "Olivia Williams",
+      "department": "Engineering",
+      "course": "Computer Science",
+      "email": "oliviawilliams@email.com",
+      "phone": "7740094300",
+      "location": "Paris"
+    },
+    {
+      "id": "c78",
+      "name": "Benjamin Martin",
+      "department": "Support",
+      "course": "Accounting",
+      "email": "benjaminmartin@email.com",
+      "phone": "7712381559",
+      "location": "London"
+    },
+    {
+      "id": "25c2",
+      "name": "Ryan Taylor",
+      "department": "Finance",
+      "course": "Design",
+      "email": "ryantaylor@email.com",
+      "phone": "8723154254",
+      "location": "Sydney"
+    },
+    {
+      "id": "560",
+      "name": "Emily Davis",
+      "department": "Engineering",
+      "course": "Computer Science",
+      "email": "emilydavis@email.com",
+      "phone": "7373850332",
+      "location": "London"
+    },
+    {
+      "id": "194f",
+      "name": "Jane Jones",
+      "department": "Finance",
+      "course": "Engineering",
+      "email": "janejones@email.com",
+      "phone": "9864485246",
+      "location": "Tokyo"
+    },
+    {
+      "id": "b1d",
+      "name": "William King",
+      "department": "Finance",
+      "course": "Accounting",
+      "email": "williamking@email.com",
+      "phone": "7738230313",
+      "location": "New York"
+    },
+    {
+      "id": "26cb",
+      "name": "Charlotte Williams",
+      "department": "Support",
+      "course": "Management",
+      "email": "charlottewilliams@email.com",
+      "phone": "7838562333",
+      "location": "London"
+    },
+    {
+      "id": "121a",
+      "name": "Olivia Lewis",
+      "department": "IT",
+      "course": "Economics",
+      "email": "olivialewis@email.com",
+      "phone": "9389309462",
+      "location": "Tokyo"
+    },
+    {
+      "id": "2488",
+      "name": "Alex Harris",
+      "department": "Sales",
+      "course": "Economics",
+      "email": "alexharris@email.com",
+      "phone": "7543576473",
+      "location": "Berlin"
+    },
+    {
+      "id": "171c",
+      "name": "Emily Williams",
+      "department": "Engineering",
+      "course": "Business",
+      "email": "emilywilliams@email.com",
+      "phone": "8396270478",
+      "location": "Paris"
+    },
+    {
+      "id": "154f",
+      "name": "Mia Martin",
+      "department": "Support",
+      "course": "Engineering",
+      "email": "miamartin@email.com",
+      "phone": "7878027678",
+      "location": "Sydney"
+    },
+    {
+      "id": "14d5",
+      "name": "Chris Taylor",
+      "department": "Sales",
+      "course": "Accounting",
+      "email": "christaylor@email.com",
+      "phone": "8087946530",
+      "location": "Paris"
+    },
+    {
+      "id": "55f",
+      "name": "Alex Allen",
+      "department": "Finance",
+      "course": "Accounting",
+      "email": "alexallen@email.com",
+      "phone": "9814633718",
+      "location": "Berlin"
+    },
+    {
+      "id": "24c0",
+      "name": "Chloe Garcia",
+      "department": "IT",
+      "course": "Management",
+      "email": "chloegarcia@email.com",
+      "phone": "7536462975",
+      "location": "Berlin"
+    },
+    {
+      "id": "1b43",
+      "name": "John Smith",
+      "department": "Support",
+      "course": "Computer Science",
+      "email": "johnsmith@email.com",
+      "phone": "7145910997",
+      "location": "Toronto"
+    },
+    {
+      "id": "195b",
+      "name": "Charlotte Johnson",
+      "department": "Marketing",
+      "course": "Design",
+      "email": "charlottejohnson@email.com",
+      "phone": "9617527985",
+      "location": "Toronto"
+    },
+    {
+      "id": "d93",
+      "name": "Ethan Jackson",
+      "department": "Marketing",
+      "course": "Business",
+      "email": "ethanjackson@email.com",
+      "phone": "7757935774",
+      "location": "Paris"
+    },
+    {
+      "id": "1bcd",
+      "name": "Samuel Miller",
+      "department": "IT",
+      "course": "Engineering",
+      "email": "samuelmiller@email.com",
+      "phone": "9487264936",
+      "location": "Tokyo"
+    },
+    {
+      "id": "1666",
+      "name": "Chris Miller",
+      "department": "Engineering",
+      "course": "Design",
+      "email": "chrismiller@email.com",
+      "phone": "7227135773",
+      "location": "Tokyo"
+    },
+    {
+      "id": "6ad",
+      "name": "Olivia Martinez",
+      "department": "Sales",
+      "course": "Design",
+      "email": "oliviamartinez@email.com",
+      "phone": "8613211208",
+      "location": "Sydney"
+    },
+    {
+      "id": "96a",
+      "name": "Ella Thompson",
+      "department": "HR",
+      "course": "Business",
+      "email": "ellathompson@email.com",
+      "phone": "7993214567",
+      "location": "New York"
+    },
+    {
+      "id": "1a2b",
+      "name": "James Brown",
+      "department": "Marketing",
+      "course": "Economics",
+      "email": "jamesbrown@email.com",
+      "phone": "8123456789",
+      "location": "London"
+    },
+    {
+      "id": "3f4e",
+      "name": "Sophia White",
+      "department": "HR",
+      "course": "Management",
+      "email": "sophiawhite@email.com",
+      "phone": "7987654321",
+      "location": "Toronto"
+    },
+    {
+      "id": "4d5c",
+      "name": "Andrew Clark",
+      "department": "IT",
+      "course": "Computer Science",
+      "email": "andrewclark@email.com",
+      "phone": "7890123456",
+      "location": "Berlin"
+    },
+    {
+      "id": "5e6f",
+      "name": "Grace Robinson",
+      "department": "Sales",
+      "course": "Business",
+      "email": "gracerobinson@email.com",
+      "phone": "7654321098",
+      "location": "Paris"
+    },
+    {
+      "id": "6f7a",
+      "name": "Matthew Walker",
+      "department": "Engineering",
+      "course": "Engineering",
+      "email": "matthewwalker@email.com",
+      "phone": "7543210987",
+      "location": "Tokyo"
+    },
+    {
+      "id": "7a8b",
+      "name": "Joshua Young",
+      "department": "Finance",
+      "course": "Economics",
+      "email": "joshuayoung@email.com",
+      "phone": "7432109876",
+      "location": "London"
+    },
+    {
+      "id": "8b9c",
+      "name": "Sarah Allen",
+      "department": "HR",
+      "course": "Management",
+      "email": "sarahallen@email.com",
+      "phone": "7321098765",
+      "location": "New York"
+    },
+    {
+      "id": "9c0d",
+      "name": "David King",
+      "department": "Support",
+      "course": "Computer Science",
+      "email": "davidking@email.com",
+      "phone": "7210987654",
+      "location": "Toronto"
+    }    
+  ]
+}
